@@ -1,5 +1,5 @@
 ## Naming Matters
-It's important to name things the same way before we start talking about anything else.
+It's important to name the things correctly before we move on.
 
 * **Command** - Always in imperative form. Shouldn't return data back, but can return unique message id
 
