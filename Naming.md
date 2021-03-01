@@ -1,4 +1,3 @@
-## Naming Matters
 It's important to name the things correctly before we move on.
 
 * **Command** - Always in imperative form. Shouldn't return data back, but can return unique message id
